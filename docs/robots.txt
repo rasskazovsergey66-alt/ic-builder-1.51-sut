@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rasskazovsergey66-alt.github.io/ic-builder-1.51-sut/sitemap.xml
