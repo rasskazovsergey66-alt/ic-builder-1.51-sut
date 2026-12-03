@@ -1,0 +1,41 @@
+body{background:rgb(210,219,230); }
+table{
+	border: thick outset black;
+	border-color : #6495ED;
+}
+th{
+	background:gray ;
+	color:orange;
+	text-align:center;
+	/*border:thin outset black;*/
+	border-color : Blue;
+}
+td{
+	background: #F0F8FF url(fon1.jpg);
+	color:black;
+	text-align: left;
+	/*border: thin outset black;*/
+	border-color : Navy;
+}
+a:link{color:black; text-decoration:none}
+a:hover{
+	color: #00008B;
+	text-decoration: blink;
+a{
+	letter-spacing : 1px;
+	white-space : pre;
+}
+}
+strong{
+	color: #00008B;
+	
+}
+a:visited{
+	color: #FFA500;
+	text-decoration:none;
+	font-size : medium;
+}
+
+li{
+	margin-left : 1cm;
+}
