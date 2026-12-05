@@ -1,72 +1,94 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://w3.org">
-<html xmlns="http://w3.org">
+<!DOCTYPE html>
+<html lang="ru">
 <head>
-<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-<title>Загрузка программы</title>
-<link rel="stylesheet" href="style.css" type="text/css" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Загрузка программы</title>
+  <link rel="stylesheet" href="style.css" type="text/css" />
 </head>
 <body>
-<div id="masthead">
-  <img src="Pictures/Logon2.jpg" width="454" height="69" alt="IC Builder" />
-</div>
-<!-- end masthead -->
-<div id="content">
-  <h2 id="pageName">Загрузка программы</h2>
-  <div class="story">
-    
-    <!-- Картинка выровнена по левому краю, как на остальных страницах -->
-    <p>
-      <img src="Pictures/selena.png" alt="Загрузка программы" width="600" style="max-width: 100%; height: auto; border: 1px solid #ccc; margin-bottom: 20px;" />
-    </p>
-    
-    <p>Добро пожаловать на страницу загрузки программы IC Builder.</p>
-    
-    <p>Для получения дистрибутива программы выберите и скачайте установочный файл для вашей операционной системы:</p>
-    
-    <!-- Кнопки загрузки в столбец -->
-    <div style="margin: 25px 0;">
-      
-      <!-- Windows -->
-      <div style="margin-bottom: 18px;">
-        <a href="https://github.com" style="display: inline-block; width: 220px; text-align: center; background-color: #006699; color: #ffffff; padding: 10px 20px; text-decoration: none; border-radius: 3px; font-weight: bold; font-size: 14px;">Скачать для Windows</a>
-        <p style="font-size: 12px; color: #555555; margin: 5px 0 0 0;">Требования: Windows 10 / 11 (x86 / x64).</p>
+
+<div class="container">
+  <header id="masthead">
+    <img src="Pictures/Logon2.jpg" width="454" height="69" alt="IC Builder" />
+  </header>
+
+  <div class="main-layout">
+    <main id="content">
+      <h2 id="pageName">Загрузка программы</h2>
+      <div class="story">
+        
+        <div class="hero-image">
+          <img src="Pictures/selena.png" alt="Загрузка программы" width="600" />
+        </div>
+        
+        <p>Добро пожаловать на страницу загрузки программы <strong>IC Builder</strong>.</p>
+        <p>Для получения дистрибутива программы выберите и скачайте установочный файл для вашей операционной системы:</p>
+        
+        <div class="download-list">
+          
+          <!-- Windows -->
+          <div class="download-card">
+            <div class="os-info">
+              <h3>Windows</h3>
+              <p>Требования: Windows 10 / 11 (x86 / x64).</p>
+            </div>
+            <a href="https://github.com" class="btn-download">
+              <svg viewBox="0 0 24 24"><path d="M12 16l-5-5h3V4h4v7h3l-5 5zm-7 2h14v2H5v-2z"/></svg>
+              Скачать для Windows
+            </a>
+          </div>
+          
+          <!-- Linux -->
+          <div class="download-card">
+            <div class="os-info">
+              <h3>Linux (.deb)</h3>
+              <p>Требования: Debian, Ubuntu, Linux Mint, Astra Linux (64-bit).</p>
+            </div>
+            <a href="https://github.com" class="btn-download">
+              <svg viewBox="0 0 24 24"><path d="M12 16l-5-5h3V4h4v7h3l-5 5zm-7 2h14v2H5v-2z"/></svg>
+              Скачать для Linux
+            </a>
+          </div>
+          
+          <!-- macOS -->
+          <div class="download-card">
+            <div class="os-info">
+              <h3>macOS (.dmg)</h3>
+              <p>Требования: macOS 13 Ventura и новее (Intel / Apple Silicon).</p>
+            </div>
+            <a href="https://github.com" class="btn-download">
+              <svg viewBox="0 0 24 24"><path d="M12 16l-5-5h3V4h4v7h3l-5 5zm-7 2h14v2H5v-2z"/></svg>
+              Скачать для macOS
+            </a>
+          </div>
+          
+        </div>
+        
+        <div class="install-note">
+          После завершения загрузки запустите установочный файл и следуйте инструкциям мастера установки.
+        </div>
+        
       </div>
-      
-      <!-- Linux -->
-      <div style="margin-bottom: 18px;">
-        <a href="https://github.com/rasskazovsergey66-alt/ic-builder-1.51-sut/releases/download/v1.51-linux/icbuilder-setup-linux-amd64-1.51.deb" style="display: inline-block; width: 220px; text-align: center; background-color: #006699; color: #ffffff; padding: 10px 20px; text-decoration: none; border-radius: 3px; font-weight: bold; font-size: 14px;">Скачать для Linux</a>
-        <p style="font-size: 12px; color: #555555; margin: 5px 0 0 0;">Требования: Debian, Ubuntu, Linux Mint, Astra Linux (64-bit).</p>
+    </main>
+
+    <nav id="navBar">
+      <div id="search">
+        <p><a href="index.html">Меню</a></p>
       </div>
-      
-      <!-- macOS -->
-      <div style="margin-bottom: 18px;">
-        <a href="https://github.com/rasskazovsergey66-alt/ic-builder-1.51-sut/releases" style="display: inline-block; width: 220px; text-align: center; background-color: #5c7685; color: #ffffff; padding: 10px 20px; text-decoration: none; border-radius: 3px; font-weight: bold; font-size: 14px;">Скачать для macOS</a>
-        <p style="font-size: 12px; color: #555555; margin: 5px 0 0 0;">Требования: macOS 13 Ventura и новее (Intel / Apple Silicon).</p>
+      <div id="sectionLinks">
+        <ul>
+          <li><a href="about.html">О программе</a></li>
+          <li><a href="interface.html">Интерфейс и терминология</a></li>
+          <li><a href="basic.html">Основы работы</a></li>
+          <li><a href="allfunctions.html">Все возможности программы</a></li>
+          <li><a href="download.html" class="active">Загрузка программы</a></li>
+        </ul>
       </div>
-      
-    </div>
-    
-    <p>После завершения загрузки запустите установочный файл и следуйте инструкциям мастера установки.</p>
-    
+    </nav>
   </div>
 </div>
-<!--end content -->
-<div id="navBar">
-  <div id="search">
-    <p><strong><a href="index.html">Меню</a></strong></p>
-  </div>
-  <div id="sectionLinks">
-    <ul>
-      <li><a href="about.html">О программе</a></li>
-      <li><a href="interface.html">Интерфейс и терминология</a></li>
-      <li><a href="basic.html">Основы работы</a></li>
-      <li><a href="allfunctions.html">Все возможности программы</a></li>
-      <li><a href="download.html">Загрузка программы</a></li>
-    </ul>
-  </div>
-</div>
-<!--end navbar -->
-<br />
+
 </body>
 </html>
 

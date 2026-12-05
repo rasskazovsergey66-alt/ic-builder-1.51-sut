@@ -1,0 +1,50 @@
+cat << 'EOF' > ~/Загрузки/ic-builder-1.51-sut-main/docs/tools.html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Инструменты — IC Builder</title>
+  <link rel="stylesheet" href="style.css" type="text/css" />
+</head>
+<body>
+<div class="container">
+  <header id="masthead">
+    <img src="Pictures/Logon2.jpg" width="454" height="69" alt="IC Builder" />
+  </header>
+  <div class="main-layout">
+    <main id="content">
+      <h2 id="pageName">Инструменты</h2>
+      <div class="story">
+        <p><img src="Pictures/MenuTools.jpg" alt="Инструменты" /></p>
+        <p>Данный раздел меню включает различные устройства, осуществляющие работу с собранной схемой. Это — генератор и логический анализатор.</p>
+
+        <p><img src="Pictures/Generator.jpg" alt="Генератор" /></p>
+        <p><strong>Генератор</strong> — устройство, формирующее импульсы с заданной частотой. В программе используется четырехфазный генератор, у которого можно задавать частоту работы и количество «посылаемых» сигналов. <em>Внимание: генератор невозможно сохранить в файле проекта, обязательно уберите его перед сохранением!</em> Четырехфазный означает, что каждая фаза (ножка) сработает последовательно при заданной частоте.</p>
+
+        <p><img src="Pictures/LA.jpg" alt="Логический анализатор" /></p>
+        <p><strong>Логический анализатор</strong> — устройство, сочетающее в себе осциллограф и память, отсюда и его назначение — запоминать и отображать импульсы от анализируемых объектов. Логический анализатор можно включить только после того, как будет включен генератор, т.к. нет необходимости анализировать сигналы с помощью этого устройства без генератора (для этих целей хорошо подходят индикаторы). Для соединения сперва необходимо нажать на кнопку «Считать объекты», затем выбрать объект и ножку. После этого запустите генератор, и логический анализатор начнёт работать, отображая все считываемые сигналы.</p>
+      </div>
+    </main>
+    <nav id="navBar">
+      <div id="search"><p><a href="index.html">Меню</a></p></div>
+      <div id="sectionLinks">
+        <ul>
+          <li><a href="about.html">О программе</a></li>
+          <li><a href="interface.html">Интерфейс и терминология</a></li>
+          <li><a href="basic.html">Основы работы</a></li>
+          <li><a href="allfunctions.html">Все возможности программы</a></li>
+          <li><a href="file.html" class="sub-link">Работа с проектами</a></li>
+          <li><a href="view.html" class="sub-link">Удобство работы в среде</a></li>
+          <li><a href="tools.html" class="sub-link active">Инструменты</a></li>
+          <li><a href="help.html" class="sub-link">Помощь</a></li>
+          <li><a href="download.html">Загрузка программы</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+</div>
+</body>
+</html>
+EOF
+
